@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mein Supermarkt – Học tiếng Đức</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>🛒 Mein Supermarkt</h1>
+    <button id="btnVi">Ẩn tiếng Việt</button>
+  </header>
+  <nav id="modes">
+    <button data-mode="shop">Bán hàng</button>
+    <button data-mode="learn">Học từ</button>
+  </nav>
+
+  <!-- BÁN HÀNG -->
+  <section id="shop">
+    <p class="score">Điểm: <b id="score">0</b> · Đúng liên tiếp: <b id="combo">0</b></p>
+    <div class="card">
+      <p id="customer"></p>
+      <p id="speech"></p>
+      <p id="speechVi" class="vi"></p>
+      <button id="btnSay">🔊 Nghe</button>
+      <button id="btnText">Ẩn/hiện câu (luyện nghe)</button>
+    </div>
+    <div class="card">
+      <b>Giỏ hàng (chạm để bỏ ra)</b>
+      <div id="basket"></div>
+      <label>Tổng tiền (€): <input id="total" type="number" inputmode="numeric" min="0"></label>
+      <button id="btnPay" class="primary">Bezahlen · Tính tiền</button>
+      <p id="result" role="status"></p>
+      <button id="btnNext" class="primary" hidden>Khách tiếp theo ▶</button>
+    </div>
+    <nav id="tabs"></nav>
+    <div id="shelf" class="grid"></div>
+  </section>
+
+  <!-- HỌC TỪ -->
+  <section id="learn" hidden>
+    <div class="card quiz">
+      <p>Mạo từ nào đúng?</p>
+      <p id="quizWord"></p>
+      <div id="quizButtons">
+        <button data-art="der">der</button>
+        <button data-art="die">die</button>
+        <button data-art="das">das</button>
+      </div>
+      <p id="quizResult" role="status"></p>
+    </div>
+    <div id="words"></div>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
